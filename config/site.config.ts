@@ -32,6 +32,18 @@ export const siteConfig: SiteConfig = {
       slug: 'grocery-deals',
       description: 'Grocery & Cashback Deals articles and buying advice',
     },
+    {
+      id: 'category-4',
+      name: 'Store Deals & Flyers',
+      slug: 'store-deals',
+      description: 'Store Deals & Flyers articles and buying advice',
+    },
+    {
+      id: 'category-5',
+      name: 'Frugal Living',
+      slug: 'frugal-living',
+      description: 'Frugal Living articles and buying advice',
+    },
   ],
 };
 

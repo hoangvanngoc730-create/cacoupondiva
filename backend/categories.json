@@ -32,5 +32,27 @@
       "rebate app deals",
       "money saving groceries"
     ]
+  },
+  {
+    "slug": "store-deals",
+    "name": "Store Deals & Flyers",
+    "keywords": [
+      "weekly store flyer deals",
+      "store sale calendar",
+      "best store deals this week",
+      "flyer matching guide",
+      "store coupon policy"
+    ]
+  },
+  {
+    "slug": "frugal-living",
+    "name": "Frugal Living",
+    "keywords": [
+      "frugal living tips",
+      "save money on groceries",
+      "low budget meal planning",
+      "household savings tips",
+      "no spend challenge"
+    ]
   }
 ]
