@@ -1,0 +1,36 @@
+/**
+ * 网站配置（由 new-site.mjs 生成，可随时手动调整）
+ */
+
+import { SiteConfig } from '@/types/article';
+
+export const siteConfig: SiteConfig = {
+  name: 'CA Coupon Diva',
+
+  description: 'Couponing guides, cashback app comparisons and grocery savings tips from CA Coupon Diva.',
+
+  url: process.env.NEXT_PUBLIC_SITE_URL || 'https://cacoupondiva.com',
+
+  contactEmail: 'contact@example.com',
+
+  categories: [
+    {
+      id: 'category-1',
+      name: 'Deal Comparisons',
+      slug: 'deal-comparisons',
+      description: 'Deal Comparisons articles and buying advice',
+    },
+    {
+      id: 'category-2',
+      name: 'Couponing Guides',
+      slug: 'coupon-guides',
+      description: 'Couponing Guides articles and buying advice',
+    },
+    {
+      id: 'category-3',
+      name: 'Grocery & Cashback Deals',
+      slug: 'grocery-deals',
+      description: 'Grocery & Cashback Deals articles and buying advice',
+    },
+  ],
+};
