@@ -6,7 +6,7 @@ category: "frugal-living"
 author: "The Coupon Diva"
 date: "2026-12-02"
 tags: ["frugal", "kitchen", "food budget"]
-featuredImage: "https://images.unsplash.com/photo-1584953528653-503bb1c9dbf8?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwyfHxncm9jZXJ5JTIwc3RvcmUlMjBmbHllciUyMHNob3BwaW5nfGVufDB8MHx8fDE3OTY5MjE4OTR8MA&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop"
+featuredImage: "https://img.theweeklyfind.site/articles/frugal-living/seed_4b7df9be12.jpg"
 ---
 
 # The Frugal Kitchen: 10 Habits That Halve Food Bills

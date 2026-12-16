@@ -6,7 +6,7 @@ category: "coupon-guides"
 author: "The Coupon Diva"
 date: "2026-12-09"
 tags: ["couponing", "beginner", "guide", "savings"]
-featuredImage: "https://images.unsplash.com/photo-1588964895597-cfccd6e2dbf9?ixid=M3w5MTI3MjB8MHwxfHNlYXJjaHwyfHxncm9jZXJ5JTIwc2hvcHBpbmclMjBzYXZpbmdzfGVufDB8MHx8fDE3OTY5MTczMzl8MA&ixlib=rb-4.1.0&w=1600&q=80&auto=format&fit=crop"
+featuredImage: "https://img.theweeklyfind.site/articles/coupon-guides/seed_b080a07956.jpg"
 ---
 
 # Beginner's Guide to Couponing: Stack, Save, Repeat
